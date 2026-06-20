@@ -1,0 +1,43 @@
+site_name: Spring AI en Backend Moderno
+site_description: Guía completa de Spring AI y desarrollo de backend con IA
+site_author: Diego Josué Rosa Pacheco
+copyright: "&copy; 2024 Spring AI Documentation"
+
+repo_url: https://diegopacheco02.github.io/aca_documentacion-tecnica_mkdocs/site/
+repo_name: aca-mkdocs-documentacion_tecnica
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: green
+      accent: orange
+
+markdown_extensions:
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Inicio: index.md
+  - Guía Spring AI: guia-spring-ia.md
+  - Configuración: configuracion.md
+  - Casos de Uso: casos-uso.md
